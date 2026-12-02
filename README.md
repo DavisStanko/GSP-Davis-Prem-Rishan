@@ -50,4 +50,4 @@ Some operating systems modify Tkinter's styling.
 
 ## License
 
-This project is licensed under the [GPL-3.0](LICENSE.md) GNU General Public License - see the [LICENSE.md](LICENSE.md) file for details
+This project uses the GPL-3.0 license. See the [LICENSE.md](LICENSE.md) file for details.
